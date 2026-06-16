@@ -31,7 +31,7 @@ class App extends Component {
         const newPosi = prev.posi + 5;
         return {
           posi: newPosi,
-          ballPosition: { left: `${newPosi}px`}
+          ballPosition: { left: "5px"}
         }
         
       })
