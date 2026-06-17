@@ -26,12 +26,13 @@ class App extends Component {
     }
 
   handleKeyDown(e) {
-    if (e.key === "ArrowRight" && this.state.renderBall) {
+    const isRightArrow = e.key === "ArrowRight" || e.code === 39;
+    if (isRightArrow && this.state.renderBall) {
       this.setState(prev => {
         const newPosi = prev.posi + 5;
         return {
           posi: newPosi,
-          ballPosition: { left: "5px"}
+          ballPosition: { left: `${newPosi}px`}
         }
         
       })
